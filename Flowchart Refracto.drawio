@@ -1,0 +1,196 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="X5r1cPBBEdkzshekbFX1" name="Page-1">
+    <mxGraphModel dx="2920" dy="1651" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="Mulai" mermaidId="n:node_mulai" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Mulai" id="-pY6mqkAxxUnhMFc8k4I-2">
+          <mxCell parent="1" style="html=1;rounded=0;whiteSpace=wrap;arcSize=50;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;" vertex="1">
+            <mxGeometry height="39" width="62" x="271" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Selesai" mermaidId="n:node_selesai" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Selesai" id="-pY6mqkAxxUnhMFc8k4I-3">
+          <mxCell parent="1" style="html=1;rounded=0;whiteSpace=wrap;arcSize=50;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;" vertex="1">
+            <mxGeometry height="39" width="73" x="266" y="1611" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Tekan tombol on/off&#xa;Perangkat menyala" mermaidId="n:node_onoff" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Tekan tombol on/off&#xa;Perangkat menyala" id="-pY6mqkAxxUnhMFc8k4I-4">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="207" x="198" y="100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Inisialisasi sistem&#xa;Cek baterai &amp; sensor" mermaidId="n:node_inisialisasi" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Inisialisasi sistem&#xa;Cek baterai &amp; sensor" id="-pY6mqkAxxUnhMFc8k4I-5">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="209" x="198" y="200" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-62" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-63" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="302.4999999999998" y="729.5000000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="LCD menyala&lt;br&gt;Tampil halaman utama" mermaidId="n:node_lcdenable" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="LCD menyala&#xa;Tampil siap ukur" id="-pY6mqkAxxUnhMFc8k4I-6">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="177" x="214" y="580" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-30" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-44" connectable="0" parent="-pY6mqkAxxUnhMFc8k4I-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=0;" value="Ya" vertex="1">
+          <mxGeometry relative="1" x="-0.2667" y="2" as="geometry">
+            <mxPoint x="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-31" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-45" connectable="0" parent="-pY6mqkAxxUnhMFc8k4I-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=0;" value="Tidak" vertex="1">
+          <mxGeometry relative="1" x="-0.223" as="geometry">
+            <mxPoint x="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="Baterai cukup?" mermaidId="n:node_baterai" mermaidBaseStyle="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Baterai cukup?" id="-pY6mqkAxxUnhMFc8k4I-11">
+          <mxCell parent="1" style="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="184" width="184" x="210.5" y="330" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Peringatan&#xa;Baterai lemah" mermaidId="n:node_peringatan" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Peringatan&#xa;Baterai lemah" id="-pY6mqkAxxUnhMFc8k4I-13">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="160" x="470" y="385.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-46" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570.0000000000002" y="1139.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="Hubungkan&#xa;modul charger" mermaidId="n:node_hubungkan" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Hubungkan&#xa;modul charger" id="-pY6mqkAxxUnhMFc8k4I-14">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="163" x="468.5" y="490" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:node_mulai-&gt;node_onoff#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="-pY6mqkAxxUnhMFc8k4I-15">
+          <mxCell edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-2" style="curved=1;startArrow=none;endArrow=block;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-4">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:node_onoff-&gt;node_inisialisasi#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="-pY6mqkAxxUnhMFc8k4I-16">
+          <mxCell edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-4" style="curved=1;startArrow=none;endArrow=block;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-5">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:node_inisialisasi-&gt;node_baterai#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="-pY6mqkAxxUnhMFc8k4I-17">
+          <mxCell edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-5" style="curved=1;startArrow=none;endArrow=block;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-11">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:node_peringatan-&gt;node_hubungkan#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="-pY6mqkAxxUnhMFc8k4I-20">
+          <mxCell edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-13" style="curved=1;startArrow=none;endArrow=block;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-14">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-48" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-58" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="Tekan tombol zero&#xa;Kalibrasi nol dengan air murni" mermaidId="n:node_zero" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Tekan tombol zero&#xa;Kalibrasi nol dengan air murni" id="-pY6mqkAxxUnhMFc8k4I-49">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="275" x="165" y="920" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-50" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-52" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="Tempatkan sampel&#xa;Pada prisma sensor brix" mermaidId="n:node_placesampel" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Tempatkan sampel&#xa;Pada prisma sensor brix" id="-pY6mqkAxxUnhMFc8k4I-51">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="229" x="188" y="1300" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Tekan tombol measure&#xa;Sensor brix baca sampel" mermaidId="n:node_measure" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Tekan tombol measure&#xa;Sensor brix baca sampel" id="-pY6mqkAxxUnhMFc8k4I-52">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="233" x="186" y="1410" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-65" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="LCD tampil hasil&#xa;Nilai % brix muncul" mermaidId="n:node_lcdhasil" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="LCD tampil hasil&#xa;Nilai % brix muncul" id="-pY6mqkAxxUnhMFc8k4I-53">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="73" width="196" x="204.5" y="1510" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-56" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-51" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-57" connectable="0" parent="-pY6mqkAxxUnhMFc8k4I-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=0;" value="Ya" vertex="1">
+          <mxGeometry relative="1" x="-0.1545" y="2" as="geometry">
+            <mxPoint x="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-75" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="1141" />
+              <mxPoint x="480" y="956.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-76" connectable="0" parent="-pY6mqkAxxUnhMFc8k4I-75" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=0;" value="Tidak" vertex="1">
+          <mxGeometry relative="1" x="-0.6928" y="-2" as="geometry">
+            <mxPoint x="-8" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="Kalibrasi berhasil?" mermaidId="n:node_kalibrasi" mermaidBaseStyle="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Kalibrasi berhasil?" id="-pY6mqkAxxUnhMFc8k4I-58">
+          <mxCell parent="1" style="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="222" width="222" x="191.5" y="1030" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:node_measure-&gt;node_lcdhasil#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="-pY6mqkAxxUnhMFc8k4I-60">
+          <mxCell edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-52" style="curved=1;startArrow=none;endArrow=block;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-53">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-64" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-49" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-66" connectable="0" parent="-pY6mqkAxxUnhMFc8k4I-64" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=0;" value="Ya" vertex="1">
+          <mxGeometry relative="1" x="-0.087" y="2" as="geometry">
+            <mxPoint x="-2" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-70" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-69" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-71" connectable="0" parent="-pY6mqkAxxUnhMFc8k4I-70" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=0;" value="Tidak" vertex="1">
+          <mxGeometry relative="1" x="0.0446" as="geometry">
+            <mxPoint x="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="Sensor terbaca?" mermaidId="n:node_baterai" mermaidBaseStyle="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Baterai cukup?" id="-pY6mqkAxxUnhMFc8k4I-63">
+          <mxCell parent="1" style="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;labelBackgroundColor=none;rounded=0;" vertex="1">
+            <mxGeometry height="184" width="184" x="210.5" y="690" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-72" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-69" parent="1" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;strokeWidth=1;labelBackgroundColor=none;rounded=0;" value="Tampilan Eror" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="752" as="geometry" />
+        </mxCell>
+        <mxCell id="-pY6mqkAxxUnhMFc8k4I-73" edge="1" parent="1" source="-pY6mqkAxxUnhMFc8k4I-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" target="-pY6mqkAxxUnhMFc8k4I-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
